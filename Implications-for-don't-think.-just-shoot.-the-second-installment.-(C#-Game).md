@@ -1,4 +1,4 @@
-## Implications for _don't think. just shoot._
+## Implications for _don't think. just shoot. the second installment_
 
 ### Suitability:
 
