@@ -10,5 +10,6 @@ Throughout the development of my outcome, I used GitHub and the GitHub Visual St
 
 ![Untitled Diagram](https://user-images.githubusercontent.com/51890733/130203305-3dbedf39-e7cd-49ce-bfb9-ed671aaf72f5.jpg)
 
+Here is the pre-development wireframe for the outcome, which helped me generate a basic structure that I can reference when building the fundamentals of the game.
 
 
