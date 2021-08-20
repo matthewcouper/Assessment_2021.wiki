@@ -2,7 +2,7 @@
 
 ### Suitability:
 
-I have ensured the game is suitable for year twelves, my chosen target audience. This is because the minimalist aesthetic design is emphasizes game-play and effectively communicates the information on screen, appropriate for 16-17 year old audiences/players. The game-play is initially challenging, with a strong learning curve and patterns to remember, and requires an intense amount of attention which is appropriate for my target audience. Design conventions are followed to avoid potential confusion for the audience/player, e.g color contrasts are utilized to make obstacles, the player, and the bullets clear and distinct from each other.
+I have ensured the game is suitable for year twelves, my chosen target audience. This is because the minimalist aesthetic design is emphasizes game-play and effectively communicates the information on screen, appropriate for 16-25 year old audiences/players. The game-play is initially challenging, with a strong learning curve and patterns to remember, and requires an intense amount of attention which is appropriate for my target audience. Design conventions are followed to avoid potential confusion for the audience/player, e.g color contrasts are utilized to make obstacles, the player, and the bullets clear and distinct from each other.
 
 ### Intellectual Property:
 
