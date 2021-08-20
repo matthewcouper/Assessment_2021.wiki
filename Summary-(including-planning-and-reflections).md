@@ -6,4 +6,9 @@ The above shows my project management tool that I used over the process of devel
 
 ![Capture2](https://user-images.githubusercontent.com/51890733/130192444-3975b63c-5f74-4070-b63c-f49c0134dda5.JPG)
 
-Throughout the development of my outcome, I used GitHub and te GitHub Visual Studio extension to upload, commit, and sync changes made to the code of the game, this allowed me to go back and view older versions of my developing outcome which I then compared to newer versions of the game in order to track its improvement and potentially go back to an older version if a current uncommitted version is unfixable.
+Throughout the development of my outcome, I used GitHub and the GitHub Visual Studio extension to upload, commit, and sync changes made to the code of the game, this allowed me to go back and view older versions of my developing outcome which I then compared to newer versions of the game in order to track its improvement and potentially go back to an older version of a current uncommitted version is unfixable.
+
+![Untitled Diagram](https://user-images.githubusercontent.com/51890733/130203305-3dbedf39-e7cd-49ce-bfb9-ed671aaf72f5.jpg)
+
+
+
